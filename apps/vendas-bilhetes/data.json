@@ -1,0 +1,480 @@
+{
+  "params": {
+    "empresa": "Bilhete Premiado",
+    "valorBilhete": 2.5,
+    "comissaoBaixa": 1,
+    "comissaoAlta": 1.2,
+    "limite": 50
+  },
+  "vendedores": [
+    {
+      "id": "mx79siy0-zxaiig",
+      "nome": "toinha"
+    },
+    {
+      "id": "mx79siy0-9hojk9",
+      "nome": "marcela"
+    },
+    {
+      "id": "mx79siy0-8i8wcm",
+      "nome": "bily"
+    },
+    {
+      "id": "mx79siy0-ryr8cl",
+      "nome": "angelita"
+    }
+  ],
+  "lancamentos": [
+    {
+      "id": "mx79siy0-spxcrg",
+      "data": "2026-11-17",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 5,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-sncboy",
+      "data": "2026-11-17",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 14,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-u5iaok",
+      "data": "2026-11-17",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 3,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-0uf5hl",
+      "data": "2026-11-18",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 8,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-q22a9x",
+      "data": "2026-11-18",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 13,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-bf6k0t",
+      "data": "2026-11-18",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 3,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-5ugmzn",
+      "data": "2026-11-19",
+      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorNome": "angelita",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-dpwss7",
+      "data": "2026-11-19",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 17,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-0of1co",
+      "data": "2026-11-19",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 4,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-luz2jh",
+      "data": "2026-11-19",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 2,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-uxkpeb",
+      "data": "2026-11-20",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 2,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-p4ksfo",
+      "data": "2026-11-20",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 7,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-67vaou",
+      "data": "2026-11-20",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 5,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-7s733r",
+      "data": "2026-11-20",
+      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-rxc4aw",
+      "data": "2026-11-21",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 12,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-eyepbt",
+      "data": "2026-11-21",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 13,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-hlryru",
+      "data": "2026-11-23",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": -5,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-9e05jc",
+      "data": "2026-11-23",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": -5,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-si8lo9",
+      "data": "2026-11-23",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": -3,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-vcu8iw",
+      "data": "2026-11-23",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 3,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy0-45c9pa",
+      "data": "2026-11-24",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.896Z"
+    },
+    {
+      "id": "mx79siy1-r9v0te",
+      "data": "2026-11-24",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 13,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-zvzlyq",
+      "data": "2026-11-24",
+      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-1mcwqu",
+      "data": "2026-11-25",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 8,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-iwrtle",
+      "data": "2026-11-25",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 9,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-eo7e9s",
+      "data": "2026-11-25",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 2,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-svfqsw",
+      "data": "2026-11-25",
+      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-zbulde",
+      "data": "2026-10-26",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 2,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-bgatya",
+      "data": "2026-10-26",
+      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-4kbvih",
+      "data": "2026-10-26",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-hcdmh9",
+      "data": "2026-10-26",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-g3bj8o",
+      "data": "2026-10-27",
+      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-4dptyg",
+      "data": "2026-10-27",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 5,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-ko8l2m",
+      "data": "2026-10-27",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 3,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-g1hmj4",
+      "data": "2026-11-30",
+      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorNome": "bily",
+      "bilhetes": 2,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-b0irjk",
+      "data": "2026-11-30",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 14,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-bjol3n",
+      "data": "2026-12-01",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 30,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-ay8air",
+      "data": "2026-12-01",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 5,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-pelvfw",
+      "data": "2026-12-02",
+      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-b7s1yi",
+      "data": "2026-12-02",
+      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorNome": "marcela",
+      "bilhetes": 20,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    },
+    {
+      "id": "mx79siy1-qwdg5h",
+      "data": "2026-12-03",
+      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorNome": "toinha",
+      "bilhetes": 11,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z"
+    }
+  ]
+}

@@ -1325,6 +1325,17 @@
      Início
      --------------------------------------------------------- */
 
+  function carregarDataJson() {
+    return fetch('data.json')
+      .then(function (r) { return r.json(); })
+      .then(function (dados) {
+        Local.ler = function() { return dados; };
+        window.localStorage.setItem(CHAVE_LOCAL, JSON.stringify(dados));
+        return dados;
+      })
+      .catch(function () { return null; });
+  }
+
   function aplicarDadosLocais() {
     var d = Local.ler();
     if (d) {
@@ -1356,10 +1367,31 @@
   }
 
   function iniciar() {
-    aplicarDadosLocais();
-    ligarEventos();
-    render();
+    var localData = Local.ler();
+    if (!localData || (!localData.lancamentos || !localData.lancamentos.length)) {
+      carregarDataJson().then(function (dados) {
+        if (dados) {
+          estado.params = dados.params;
+          estado.vendedores = dados.vendedores;
+          estado.lancamentos = dados.lancamentos;
+          ligarEventos();
+          render();
+        } else {
+          aplicarDadosLocais();
+          ligarEventos();
+          render();
+        }
+        iniciarNuvem();
+      });
+    } else {
+      aplicarDadosLocais();
+      ligarEventos();
+      render();
+      iniciarNuvem();
+    }
+  }
 
+  function iniciarNuvem() {
     Nuvem.iniciar(function (primeira) {
       if (primeira) {
         estado.backend = 'nuvem';
