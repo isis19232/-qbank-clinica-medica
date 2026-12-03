@@ -105,6 +105,7 @@
     de: '',
     ate: '',
     filtroVendedor: '',
+    filtroLocalidade: '',
     backend: 'local',
     exemplo: false,
     pronto: false,
@@ -326,6 +327,7 @@
     return estado.lancamentos.filter(function (l) {
       if (r.de && (l.data < r.de || l.data > r.ate)) return false;
       if (comFiltroVendedor && estado.filtroVendedor && l.vendedorId !== estado.filtroVendedor) return false;
+      if (estado.filtroLocalidade && l.localidade !== estado.filtroLocalidade) return false;
       return true;
     }).sort(function (a, b) {
       if (a.data === b.data) return String(b.id).localeCompare(String(a.id));
@@ -700,6 +702,16 @@
     html += bannerExemplo();
     html += '<div class="section-title"><h2>Vendas</h2><span class="eyebrow">' + lista.length + ' lançamento' + (lista.length === 1 ? '' : 's') + '</span></div>';
     html += '<div>' + chipsPeriodo() + '</div>';
+
+    var localidades = new Set(estado.lancamentos.map(function (l) { return l.localidade || ''; }).filter(Boolean));
+    if (localidades.size > 1) {
+      html += '<div class="field"><label for="f-localidade">Localidade</label>' +
+        '<select class="select" id="f-localidade" data-acao="filtro-localidade">' +
+        '<option value="">Todas as localidades</option>' +
+        Array.from(localidades).sort().map(function (loc) {
+          return '<option value="' + esc(loc) + '"' + (loc === estado.filtroLocalidade ? ' selected' : '') + '>' + esc(loc) + '</option>';
+        }).join('') + '</select></div>';
+    }
 
     html += '<div class="field"><label for="f-vendedor">Vendedor</label>' +
       '<select class="select" id="f-vendedor" data-acao="filtro-vendedor">' +
@@ -1214,6 +1226,7 @@
       var a = acaoDe(ev.target);
       if (!a) return;
       if (a.acao === 'filtro-vendedor') { estado.filtroVendedor = ev.target.value; render(); }
+      if (a.acao === 'filtro-localidade') { estado.filtroLocalidade = ev.target.value; render(); }
       if (a.acao === 'data-de') { estado.de = ev.target.value; render(); }
       if (a.acao === 'data-ate') { estado.ate = ev.target.value; render(); }
     });

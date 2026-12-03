@@ -1,6 +1,6 @@
 {
   "params": {
-    "empresa": "Bilhete Premiado",
+    "empresa": "Bilhete Premiado - Múltiplas Localidades",
     "valorBilhete": 2.5,
     "comissaoBaixa": 1,
     "comissaoAlta": 1.2,
@@ -8,473 +8,941 @@
   },
   "vendedores": [
     {
-      "id": "mx79siy0-zxaiig",
-      "nome": "toinha"
+      "id": "mx7aac4q-n3d1uo",
+      "nome": "toinha",
+      "localidade": "Itinga"
     },
     {
-      "id": "mx79siy0-9hojk9",
-      "nome": "marcela"
+      "id": "mx7aac4q-7vk60l",
+      "nome": "marcela",
+      "localidade": "Itinga"
     },
     {
-      "id": "mx79siy0-8i8wcm",
-      "nome": "bily"
+      "id": "mx7aac4q-7oyxzl",
+      "nome": "bily",
+      "localidade": "Itinga"
     },
     {
-      "id": "mx79siy0-ryr8cl",
-      "nome": "angelita"
+      "id": "mx7aac4q-suxekz",
+      "nome": "angelita",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7aac4q-n9322c",
+      "nome": "lidia",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7aac4q-881m79",
+      "nome": "maria",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7aac4q-e0cx8e",
+      "nome": "regiane",
+      "localidade": "Bom Jesus das Selvas"
     }
   ],
   "lancamentos": [
     {
+      "id": "mx79siy1-zbulde",
+      "data": "2026-10-26",
+      "vendedorId": "mx7aac4q-n3d1uo",
+      "vendedorNome": "toinha",
+      "bilhetes": 2,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx79siy1-bgatya",
+      "data": "2026-10-26",
+      "vendedorId": "mx7aac4q-suxekz",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx79siy1-4kbvih",
+      "data": "2026-10-26",
+      "vendedorId": "mx7aac4q-7oyxzl",
+      "vendedorNome": "bily",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx79siy1-hcdmh9",
+      "data": "2026-10-26",
+      "vendedorId": "mx7aac4q-7vk60l",
+      "vendedorNome": "marcela",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx79siy1-g3bj8o",
+      "data": "2026-10-27",
+      "vendedorId": "mx7aac4q-suxekz",
+      "vendedorNome": "angelita",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx79siy1-4dptyg",
+      "data": "2026-10-27",
+      "vendedorId": "mx7aac4q-7vk60l",
+      "vendedorNome": "marcela",
+      "bilhetes": 5,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx79siy1-ko8l2m",
+      "data": "2026-10-27",
+      "vendedorId": "mx7aac4q-n3d1uo",
+      "vendedorNome": "toinha",
+      "bilhetes": 3,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8glw-a04os1",
+      "data": "2026-11-10",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 50,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.365Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-n23gdf",
+      "data": "2026-11-10",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-1ioxj5",
+      "data": "2026-11-11",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 32,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-272wxa",
+      "data": "2026-11-11",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-7qbqh6",
+      "data": "2026-11-12",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 40,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-db9p1j",
+      "data": "2026-11-12",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-403x4z",
+      "data": "2026-11-14",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 64,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-6b553u",
+      "data": "2026-11-16",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 50,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
       "id": "mx79siy0-spxcrg",
       "data": "2026-11-17",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 5,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-sncboy",
       "data": "2026-11-17",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 14,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-u5iaok",
       "data": "2026-11-17",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": 3,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-nh9jgr",
+      "data": "2026-11-17",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 56,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-9vpgwo",
+      "data": "2026-11-17",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy0-0uf5hl",
       "data": "2026-11-18",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 8,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-q22a9x",
       "data": "2026-11-18",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 13,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-bf6k0t",
       "data": "2026-11-18",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": 3,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-gjk529",
+      "data": "2026-11-18",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 31,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-a5q4vz",
+      "data": "2026-11-18",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy0-5ugmzn",
       "data": "2026-11-19",
-      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorId": "mx7aac4q-suxekz",
       "vendedorNome": "angelita",
       "bilhetes": 15,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-dpwss7",
       "data": "2026-11-19",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 17,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-0of1co",
       "data": "2026-11-19",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 4,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-luz2jh",
       "data": "2026-11-19",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": 2,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-0b2o1c",
+      "data": "2026-11-19",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 52,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy0-uxkpeb",
       "data": "2026-11-20",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": 2,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-p4ksfo",
       "data": "2026-11-20",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 7,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-67vaou",
       "data": "2026-11-20",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 5,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-7s733r",
       "data": "2026-11-20",
-      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorId": "mx7aac4q-suxekz",
       "vendedorNome": "angelita",
       "bilhetes": 10,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-6jnfxp",
+      "data": "2026-11-20",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 50,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-x0ouwb",
+      "data": "2026-11-20",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 20,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy0-rxc4aw",
       "data": "2026-11-21",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 12,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-eyepbt",
       "data": "2026-11-21",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 13,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-ttz3h0",
+      "data": "2026-11-21",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 34,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-gcgqfm",
+      "data": "2026-11-21",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 12,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy0-hlryru",
       "data": "2026-11-23",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": -5,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-9e05jc",
       "data": "2026-11-23",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": -5,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-si8lo9",
       "data": "2026-11-23",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": -3,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy0-vcu8iw",
       "data": "2026-11-23",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": 3,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-1r4cll",
+      "data": "2026-11-23",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 76,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-3zm505",
+      "data": "2026-11-23",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 20,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy0-45c9pa",
       "data": "2026-11-24",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 10,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.896Z"
+      "criadoEm": "2026-12-03T08:05:37.896Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-r9v0te",
       "data": "2026-11-24",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 13,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-zvzlyq",
       "data": "2026-11-24",
-      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorId": "mx7aac4q-suxekz",
       "vendedorNome": "angelita",
       "bilhetes": 10,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-7dzm8d",
+      "data": "2026-11-24",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 24,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy1-1mcwqu",
       "data": "2026-11-25",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 8,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-iwrtle",
       "data": "2026-11-25",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 9,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-eo7e9s",
       "data": "2026-11-25",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": 2,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-svfqsw",
       "data": "2026-11-25",
-      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorId": "mx7aac4q-suxekz",
       "vendedorNome": "angelita",
       "bilhetes": 10,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
-      "id": "mx79siy1-zbulde",
-      "data": "2026-10-26",
-      "vendedorId": "mx79siy0-zxaiig",
-      "vendedorNome": "toinha",
-      "bilhetes": 2,
+      "id": "mx7a8gm6-k6otjx",
+      "data": "2026-11-25",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 96,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-tcc8ys",
+      "data": "2026-11-25",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 20,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
-      "id": "mx79siy1-bgatya",
-      "data": "2026-10-26",
-      "vendedorId": "mx79siy0-ryr8cl",
-      "vendedorNome": "angelita",
-      "bilhetes": 10,
+      "id": "mx7a8gm6-nldtyo",
+      "data": "2026-11-26",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 62,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-tkyily",
+      "data": "2026-11-26",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 20,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
-      "id": "mx79siy1-4kbvih",
-      "data": "2026-10-26",
-      "vendedorId": "mx79siy0-8i8wcm",
-      "vendedorNome": "bily",
-      "bilhetes": 10,
+      "id": "mx7a8gm6-nwazi6",
+      "data": "2026-11-27",
+      "vendedorId": "mx7aac4q-881m79",
+      "vendedorNome": "maria",
+      "bilhetes": 30,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
-      "id": "mx79siy1-hcdmh9",
-      "data": "2026-10-26",
-      "vendedorId": "mx79siy0-9hojk9",
-      "vendedorNome": "marcela",
+      "id": "mx7a8gm6-xm3ok1",
+      "data": "2026-11-27",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 73,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-4jwy2v",
+      "data": "2026-11-27",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 20,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-y7z92d",
+      "data": "2026-11-28",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 63,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-xzo4p7",
+      "data": "2026-11-28",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
       "bilhetes": 15,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
-    },
-    {
-      "id": "mx79siy1-g3bj8o",
-      "data": "2026-10-27",
-      "vendedorId": "mx79siy0-ryr8cl",
-      "vendedorNome": "angelita",
-      "bilhetes": 10,
-      "valorBilhete": 2.5,
-      "comissaoUnit": 1,
-      "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
-    },
-    {
-      "id": "mx79siy1-4dptyg",
-      "data": "2026-10-27",
-      "vendedorId": "mx79siy0-9hojk9",
-      "vendedorNome": "marcela",
-      "bilhetes": 5,
-      "valorBilhete": 2.5,
-      "comissaoUnit": 1,
-      "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
-    },
-    {
-      "id": "mx79siy1-ko8l2m",
-      "data": "2026-10-27",
-      "vendedorId": "mx79siy0-zxaiig",
-      "vendedorNome": "toinha",
-      "bilhetes": 3,
-      "valorBilhete": 2.5,
-      "comissaoUnit": 1,
-      "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy1-g1hmj4",
       "data": "2026-11-30",
-      "vendedorId": "mx79siy0-8i8wcm",
+      "vendedorId": "mx7aac4q-7oyxzl",
       "vendedorNome": "bily",
       "bilhetes": 2,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-b0irjk",
       "data": "2026-11-30",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 14,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-wthczn",
+      "data": "2026-11-30",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 70,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-95xhc6",
+      "data": "2026-11-30",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 10,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy1-bjol3n",
       "data": "2026-12-01",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 30,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-ay8air",
       "data": "2026-12-01",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 5,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-8vt2l8",
+      "data": "2026-12-01",
+      "vendedorId": "mx7aac4q-e0cx8e",
+      "vendedorNome": "regiane",
+      "bilhetes": 15,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
+    },
+    {
+      "id": "mx7a8gm6-46sxif",
+      "data": "2026-12-01",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 57,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy1-pelvfw",
       "data": "2026-12-02",
-      "vendedorId": "mx79siy0-ryr8cl",
+      "vendedorId": "mx7aac4q-suxekz",
       "vendedorNome": "angelita",
       "bilhetes": 10,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     },
     {
       "id": "mx79siy1-b7s1yi",
       "data": "2026-12-02",
-      "vendedorId": "mx79siy0-9hojk9",
+      "vendedorId": "mx7aac4q-7vk60l",
       "vendedorNome": "marcela",
       "bilhetes": 20,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
+    },
+    {
+      "id": "mx7a8gm6-p8zils",
+      "data": "2026-12-02",
+      "vendedorId": "mx7aac4q-n9322c",
+      "vendedorNome": "lidia",
+      "bilhetes": 72,
+      "valorBilhete": 2.5,
+      "comissaoUnit": 1.2,
+      "obs": "",
+      "criadoEm": "2026-12-03T08:18:01.374Z",
+      "localidade": "Bom Jesus das Selvas"
     },
     {
       "id": "mx79siy1-qwdg5h",
       "data": "2026-12-03",
-      "vendedorId": "mx79siy0-zxaiig",
+      "vendedorId": "mx7aac4q-n3d1uo",
       "vendedorNome": "toinha",
       "bilhetes": 11,
       "valorBilhete": 2.5,
       "comissaoUnit": 1,
       "obs": "",
-      "criadoEm": "2026-12-03T08:05:37.897Z"
+      "criadoEm": "2026-12-03T08:05:37.897Z",
+      "localidade": "Itinga"
     }
   ]
 }
